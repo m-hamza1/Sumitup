@@ -1,0 +1,324 @@
+/* Material Symbols */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* General Reset */
+body, html, div, p, h1, h2, h3, h4, h5, h6, button, span {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lexend', sans-serif;
+}
+
+/* Page Background */
+.video-page {
+  background-color: #f6f6f8;
+  color: #111318;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f2f4;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header .container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  color: #135bec;
+  font-size: 28px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.profile-btn button {
+  background: #f6f6f8;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.profile-btn button:hover {
+  background: #e0e0e0;
+}
+
+/* Main Content */
+.main {
+  flex: 1;
+  padding: 48px 16px 80px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.video-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #f0f2f4;
+  padding: 4px 12px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* Processing Card */
+.processing-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #f0f2f4;
+  border-radius: 12px;
+  max-width: 768px;
+  margin: 0 auto;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.video-preview {
+  position: relative;
+  width: 100%;
+  height: 192px;
+  background-color: #e0e0e0;
+}
+
+.video-bg {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.9;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(19, 91, 236, 0.1);
+  backdrop-filter: blur(1px);
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Processing Info */
+.processing-info {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #135bec;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.animate-pulse {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Progress Bar */
+.progress-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  height: 10px;
+  width: 100%;
+  background-color: #f0f2f4;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  width: 45%;
+  height: 100%;
+  background-color: #135bec;
+  position: relative;
+  overflow: hidden;
+  transition: width 0.5s ease-in-out;
+}
+
+.progress-bar-fill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.2), transparent);
+  transform: translateX(-100%);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+.progress-note {
+  font-size: 12px;
+  font-style: italic;
+  color: #616f89;
+  margin-top: 4px;
+}
+
+/* Cancel Button */
+.cancel-btn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cancel-btn button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #f0f2f4;
+  background: #ffffff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancel-btn button:hover {
+  background: #fee2e2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.header-row {
+  display: flex;
+  align-items: flex-start; /* Aligns arrow with top of text */
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Style the back button circle */
+.back-btn {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%; /* Circle shape */
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #111318;
+  transition: all 0.2s ease;
+  flex-shrink: 0; /* Prevents button from squishing */
+}
+
+.back-btn:hover {
+  background-color: #f0f2f5;
+  border-color: #d1d5db;
+  transform: translateX(-2px); /* Subtle movement hint */
+}
+
+.back-btn span {
+  font-size: 20px;
+}
+
+/* Adjust page-header to remove its default bottom margin since header-row handles it */
+.page-header {
+  margin-bottom: 0; 
+}
+
+/* Keep existing font styles */
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #111318;
+  line-height: 1; /* Tighter line height helps alignment */
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #135bec;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+

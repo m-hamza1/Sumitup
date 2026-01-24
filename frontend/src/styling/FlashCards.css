@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+  font-family: "Lexend", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f6f6f8;
+}
+
+/* HEADER */
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 64px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 32px;
+  color: #135bec;
+}
+
+.search-box {
+  display: none;
+}
+
+.search-box input {
+  border: none;
+  background: #f0f2f4;
+  padding: 8px;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* SHOW SEARCH ON LARGE SCREENS */
+@media (min-width: 768px) {
+  .search-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #f0f2f4;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-right a {
+  text-decoration: none;
+  color: #111318;
+  font-size: 14px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+/* CONTAINER */
+.flashcards-container {
+  max-width: 960px;
+  margin: auto;
+  padding: 24px;
+}
+
+/* PAGE HEADER */
+.page-header {
+  margin-bottom: 24px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #616f89;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.title-row h1 {
+  font-size: 36px;
+  margin: 8px 0;
+}
+
+.file-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+/* PROGRESS */
+.progress-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.progress-text {
+  font-size: 14px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 20%;
+  height: 100%;
+  background: #135bec;
+}
+
+/* FLASHCARD */
+.flashcard {
+  position: relative;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 48px 24px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+  cursor: pointer;
+}
+
+.flashcard h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.flashcard p {
+  color: #616f89;
+}
+
+.flashcard code {
+  background: #f0f2f4;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #ebf2ff;
+  color: #135bec;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.flip-hint {
+  margin-top: 24px;
+  color: #9ca3af;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+/* CONTROLS */
+.controls {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: #616f89;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-primary {
+  background: #135bec;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  font-weight: 700;
+  cursor: pointer;
+}

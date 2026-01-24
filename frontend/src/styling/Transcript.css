@@ -1,0 +1,231 @@
+/* General */
+body, html, .lecture-page {
+  margin: 0;
+  padding: 0;
+  font-family: "Lexend", "Noto Sans", sans-serif;
+  background-color: #f6f6f8;
+  color: #111318;
+  height: 100%;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  border-bottom: 1px solid #e2e8f0;
+  background-color: white;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-left .logo {
+  background-color: #135bec20;
+  color: #135bec;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.header-left h2 {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.header-left .lecture-title {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-right a {
+  font-size: 14px;
+  color: #111318;
+  text-decoration: none;
+}
+
+.header-right a:hover {
+  color: #135bec;
+}
+
+.btn-primary {
+  background-color: #135bec;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  color: #111318;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.profile-btn {
+  background-color: #f1f5f9;
+  border: none;
+  border-radius: 50%;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.content-wrapper {
+  display: flex;
+  height: calc(100vh - 64px);
+  background-color: #f6f6f8;
+}
+
+.sidebar-left {
+  width: 240px;
+  background-color: white;
+  border-right: 1px solid #e2e8f0;
+  padding: 16px;
+}
+
+.sidebar-left nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-left button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  background-color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar-left button:hover {
+  background-color: #f1f5f9;
+}
+
+.sidebar-left button.active {
+  background-color: #eef2ff;
+  border-color: #135bec;
+  color: #135bec;
+}
+
+.sidebar-right {
+  width: 300px;
+  background-color: white;
+  border-left: 1px solid #e2e8f0;
+  padding: 16px;
+}
+
+
+.lecture-main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.video-placeholder {
+  position: relative;
+  background-color: black;
+  aspect-ratio: 16/9;
+  border-radius: 12px;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+/* Transcript */
+.transcript-section {
+  margin-top: 20px;
+}
+
+.transcript-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.transcript-item .time {
+  width: 60px;
+  font-family: monospace;
+  font-size: 12px;
+  text-align: right;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.transcript-item.highlight {
+  background-color: rgba(19, 91, 236, 0.1);
+  border-left: 4px solid #135bec;
+  padding-left: 12px;
+  border-radius: 4px;
+}
+
+.transcript-item.urdu-text p {
+  text-align: right;
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 16px;
+}
+
+.transcript-item .translation {
+  font-size: 12px;
+  font-style: italic;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+/* Summary Sidebar */
+.summary-card {
+  background-color: #eef2ff;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #c7d2fe;
+}
+
+.summary-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+  color: #3730a3;
+  margin-bottom: 8px;
+}
+
+.btn-view-summary {
+  background-color: white;
+  border: 1px solid #c7d2fe;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn-view-summary:hover {
+  background-color: #c7d2fe;
+}
+

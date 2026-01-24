@@ -1,0 +1,284 @@
+/* --- UploadVideo.css --- */
+
+/* Wrapper for the content area */
+.upload-page-content {
+  padding: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Centers the card horizontally */
+}
+
+/* Container restricts max width so it doesn't stretch too wide */
+.upload-container {
+  max-width: 800px;
+  width: 100%;
+}
+
+/* Page Title styling */
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #111318;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: #616f89;
+}
+
+/* Card Styling */
+.upload-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+}
+
+/* Tabs */
+.upload-tabs {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 24px;
+  background: #fafafa;
+}
+
+.upload-tabs .tab {
+  border-bottom: 2px solid #135bec;
+  color: #135bec;
+  padding: 16px 4px;
+  background: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Drag & Drop Area */
+.upload-body {
+  padding: 32px;
+}
+
+.drag-area {
+  border: 2px dashed #dbdfe6;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  background: #f9fafb;
+  margin-bottom: 24px;
+  transition: border-color 0.2s;
+}
+
+.drag-area:hover {
+  border-color: #135bec;
+  background: #f0f4ff;
+}
+
+.drag-area .icon-circle {
+  background: white;
+  padding: 12px;
+  border-radius: 50%;
+  display: inline-flex;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.drag-area .highlight {
+  color: #135bec;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.file-types {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.file-types span {
+  font-size: 11px;
+  font-weight: 700;
+  background: #e0e7ff;
+  color: #135bec;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* Or line */
+.or-line {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9ca3af;
+  margin: 20px 0;
+  position: relative;
+}
+
+/* Link input */
+.link-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.link-input input {
+  flex: 1;
+  padding: 12px 12px 12px 44px;
+  border: 1px solid #dbdfe6;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.link-input .input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #616f89;
+  display: flex;
+}
+
+.link-input button {
+  background: rgba(19,91,236,0.1);
+  border: none;
+  border-radius: 10px;
+  padding: 0 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #135bec;
+  font-size: 14px;
+}
+
+/* Generate Button */
+.generate-btn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.generate-btn button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #135bec;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.generate-btn button:hover {
+  background-color: #0f4bc4;
+}
+
+/* Pro Tip Box */
+.pro-tip {
+  display: flex;
+  align-items: flex-start;
+  background: #f0f9ff;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #cfe8ff;
+  gap: 12px;
+}
+
+.pro-tip .material-symbols-outlined {
+  color: #135bec;
+  font-size: 20px;
+}
+
+.pro-tip .tip-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 2px;
+}
+
+.pro-tip .tip-text {
+  font-size: 13px;
+  color: #1e3a8a;
+}
+
+/* --- Add/Update these in UploadVideo.css --- */
+
+/* Aligns the back button and the title text side-by-side */
+.header-row {
+  display: flex;
+  align-items: flex-start; /* Aligns arrow with top of text */
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Style the back button circle */
+.back-btn {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%; /* Circle shape */
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #111318;
+  transition: all 0.2s ease;
+  flex-shrink: 0; /* Prevents button from squishing */
+}
+
+.back-btn:hover {
+  background-color: #f0f2f5;
+  border-color: #d1d5db;
+  transform: translateX(-2px); /* Subtle movement hint */
+}
+
+.back-btn span {
+  font-size: 20px;
+}
+
+/* Adjust page-header to remove its default bottom margin since header-row handles it */
+.page-header {
+  margin-bottom: 0; 
+}
+
+/* Keep existing font styles */
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #111318;
+  line-height: 1; /* Tighter line height helps alignment */
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #135bec;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}

@@ -1,0 +1,231 @@
+/* Page layout */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-family: 'Lexend', "Noto Sans", sans-serif;
+  background-color: #f6f6f8;
+}
+
+/* Background blur circles */
+.bg-blur {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.bg-blur::before,
+.bg-blur::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+}
+.bg-blur::before {
+  top: -20%;
+  left: -10%;
+  width: 50%;
+  height: 50%;
+  background-color: rgba(19, 91, 236, 0.05);
+}
+.bg-blur::after {
+  top: 40%;
+  right: -10%;
+  width: 40%;
+  height: 40%;
+  background-color: rgba(19, 91, 236, 0.1);
+}
+
+/* Container */
+.login-container {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 480px;
+  padding: 1rem;
+}
+
+/* Logo section */
+.logo-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.logo-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #135bec;
+  color: white;
+  border-radius: 0.5rem;
+}
+
+.logo-svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111318;
+}
+
+/* Card */
+.card {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+}
+
+.card-header h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.card-header p {
+  font-size: 0.875rem;
+  color: #616f89;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper input {
+  width: 85%;
+  padding: 0.75rem 2.5rem 0.75rem 2.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.input-wrapper .icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.input-wrapper .show-pass {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #9ca3af;
+}
+
+.forgot-pass {
+  text-align: right;
+  margin-top: 0.25rem;
+}
+
+.forgot-pass a {
+  color: #135bec;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Submit button */
+.submit-btn {
+  background-color: #135bec;
+  color: white;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.submit-btn:hover {
+  background-color: #0f4bc4;
+}
+
+/* Divider */
+.divider {
+  position: relative;
+  text-align: center;
+  margin: 1.5rem 0;
+  font-size: 0.75rem;
+  color: #616f89;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #e2e8f0;
+  z-index: -1;
+  transform: translateY(-50%);
+}
+
+.divider span {
+  background-color: #fff;
+  padding: 0 0.5rem;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center; /* vertically centers icon and text */
+  justify-content: center;
+  gap: 0.5rem;        /* space between icon and text */
+  height: 3rem;
+  border: 1px solid #dbdfe6;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  color: #111318;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.google-btn:hover {
+  background-color: #f2f2f2;
+}
+
+.google-icon {
+  width: 20px;  /* fix icon size */
+  height: 20px;
+}
+
+/* Signup link */
+.signup-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+}
+
+.signup-link a {
+  color: #135bec;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Footer */
+.copyright {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 1.5rem;
+}

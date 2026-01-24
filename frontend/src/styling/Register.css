@@ -1,0 +1,238 @@
+.password-hint {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+/* Page layout */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9fafb;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background-color: #fff;
+  border-bottom: 1px solid #dbdfe6;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header .logo-icon {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(59, 130, 246, 0.1); /* primary/10 */
+  border-radius: 0.5rem;
+}
+
+.header h2 {
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.header a {
+  text-decoration: none;
+  color: #616f89;
+  font-weight: 500;
+}
+
+/* Main card */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background-color: #fff;
+  border: 1px solid #dbdfe6;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+/* Card Header */
+.card-header {
+  text-align: center;
+  padding: 1.5rem 1.5rem 0.5rem 1.5rem;
+}
+
+.card-header h1 {
+  font-size: 1.875rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.card-header p {
+  color: #616f89;
+  font-size: 0.875rem;
+}
+
+/* Google Button */
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  height: 3rem;
+  border: 1px solid #dbdfe6;
+  margin: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.google-btn svg {
+  width: 20px;   /* smaller width */
+  height: 20px;  /* smaller height */
+}
+
+/* OR Divider */
+.or-divider {
+  position: relative;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.or-divider span {
+  background-color: #fff;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  color: #616f89;
+}
+
+.or-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 1px;
+  background-color: #dbdfe6;
+  transform: translateY(-50%);
+  z-index: -1;
+}
+
+/* Form */
+.form {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #111318;
+}
+
+.form input {
+  height: 3rem;
+  padding: 0 2.75rem 0 1rem;
+  margin-top: 0.25rem;
+  border-radius: 0.5rem;
+  border: 1px solid #dbdfe6;
+  font-size: 1rem;
+}
+
+
+
+
+.terms {
+  display: flex;
+  align-items: center; /* vertically center checkbox and text */
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #616f89;
+  flex-wrap: nowrap; /* prevent wrapping */
+  white-space: nowrap; /* prevent line breaks */
+}
+
+
+.terms a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Submit Button */
+.submit-btn {
+  height: 3rem;
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+/* Footer */
+.card-footer {
+  text-align: center;
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+  color: #616f89;
+}
+
+.card-footer a {
+  color: #3b82f6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper input {
+  width: 85%;
+  padding: 0.75rem 2.5rem 0.75rem 2.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.input-wrapper .icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.input-wrapper .show-pass {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #9ca3af;
+}
+

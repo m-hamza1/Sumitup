@@ -1,0 +1,247 @@
+/* Reset & Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page wrapper */
+.settings-page {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Lexend', sans-serif;
+  background-color: #f6f6f8;
+  color: #111318;
+}
+
+/* Sidebar (unchanged) */
+.sidebar {
+  width: 280px;
+  background-color: #fff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 8px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(19, 91, 236, 0.1);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #135bec;
+}
+
+.logo-text h1 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.logo-text p {
+  font-size: 12px;
+  color: #616f89;
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #616f89;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #f5f5f5;
+  color: #111318;
+}
+
+.nav-item.active {
+  background-color: #eef4ff;
+  color: #135bec;
+  font-weight: 600;
+}
+
+.nav-item span {
+  font-size: 20px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #f0f2f4;
+  padding-top: 20px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f0f2f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-avatar span {
+  font-size: 20px;
+  color: #9ca3af;
+}
+
+.user-details p {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111318;
+}
+
+.user-details span {
+  font-size: 11px;
+  color: #616f89;
+}
+
+/* --- Main Content Area --- */
+.main-content {
+  flex: 1;
+  padding: 40px; /* Add padding around the whole area */
+  overflow-y: auto;
+}
+
+/* Wrapper to stack Header and Card vertically */
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Space between Header and Card */
+  max-width: 800px; /* Optional: Constrain width so it doesn't stretch too wide */
+  margin: 0 auto; /* Center the stack horizontally */
+}
+
+/* Header styling */
+.page-header {
+  width: 100%;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #111318;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #616f89;
+  font-weight: 500;
+}
+
+/* Theme Card styling */
+.theme-card {
+    position: relative;
+  width: 900px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background-color: #fff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  right: 130px;
+}
+
+.theme-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: linear-gradient(to right, #eff6ff, #ffffff);
+  border-bottom: 1px solid #f0f2f4;
+}
+
+.theme-icon {
+  width: 48px;
+  height: 48px;
+  background-color: #fff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #135bec;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.theme-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.theme-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+}
+
+.theme-body p:first-child {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111318;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #135bec;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.theme-toggle:hover {
+  background-color: #0f4bc4;
+}
+
+.theme-toggle span:first-child {
+    font-size: 18px;
+}

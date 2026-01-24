@@ -1,0 +1,31 @@
+.app-header {
+  position: sticky; /* or fixed */
+  top: 0;
+  z-index: 100;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-left: 16px;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+.logout-btn .material-symbols-outlined {
+  font-size: 18px;
+}
